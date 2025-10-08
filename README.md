@@ -9,7 +9,7 @@ Possui duas abordagens de classificação:
 LINQ – utiliza expressões funcionais para filtrar categorias.
 Foreach – abordagem imperativa tradicional.
 Deixei com as duas abordagens para mostrar diferentes formas de implementar a mesma lógica, mostrando clareza e flexibilidade na solução.
-Retorna "Nenhuma palavra encontrada" caso não haja correspondência.
+Retorna "Nenhuma palavra encontrada" caso não haja correspondência de palavras-chave
 
 Arquitetura:
 O projeto segue o padrão hexagonal, mas como se trata apenas de um desafio de lógica, não foram implementados controllers ou integração com banco de dados.
