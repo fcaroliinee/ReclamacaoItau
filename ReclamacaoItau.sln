@@ -1,0 +1,70 @@
+Microsoft Visual Studio Solution File, Format Version 13.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.0.34567.0
+MinimumVisualStudioVersion = 10.0.40219.1
+
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "1-Driving", "1-Driving", "{B52F0A48-7D5B-4F6F-A7AE-1B3B4A80C7B7}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "2-Core", "2-Core", "{D5A3C978-8A12-4E69-8F25-90B5E4372ACF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "3-Driven", "3-Driven", "{E6A7D1A3-DB52-4FA0-9F1B-BA986623AE55}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "4-Teste", "4-Teste", "{F7C3A2E5-4A9D-4E5E-87C3-DA3B5F2E6C5A}"
+EndProject
+
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ReclamacaoItau.API", "ReclamacaoItau.API\ReclamacaoItau.API.csproj", "{1F7F8F77-1234-4D4E-B5A1-5BBD3E789DCC}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ReclamacaoItau.Application", "ReclamacaoItau.Application\ReclamacaoItau.Application.csproj", "{3E8A6F12-88C4-4C28-AE41-AD38F8B6AA7B}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ReclamacaoItau.Core", "ReclamacaoItau.Core\ReclamacaoItau.Domain.csproj", "{5A9C3E42-66E4-44D5-9D6F-BA7D9E7B1F23}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ReclamacaoItau.Adapter.Data", "ReclamacaoItau.Adapter.Data\ReclamacaoItau.Adapter.Data.csproj", "{7D2F8E64-EE58-4F3E-B4C5-BD8A9E3C7D42}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ReclamacaoItau.Tests", "ReclamacaoItau.Tests\ReclamacaoItau.Tests.csproj", "{9E3C2A11-6F7B-4BA5-BE1A-F8E3D5C7A41D}"
+EndProject
+
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F7F8F77-1234-4D4E-B5A1-5BBD3E789DCC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F7F8F77-1234-4D4E-B5A1-5BBD3E789DCC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F7F8F77-1234-4D4E-B5A1-5BBD3E789DCC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F7F8F77-1234-4D4E-B5A1-5BBD3E789DCC}.Release|Any CPU.Build.0 = Release|Any CPU
+
+		{3E8A6F12-88C4-4C28-AE41-AD38F8B6AA7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E8A6F12-88C4-4C28-AE41-AD38F8B6AA7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E8A6F12-88C4-4C28-AE41-AD38F8B6AA7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E8A6F12-88C4-4C28-AE41-AD38F8B6AA7B}.Release|Any CPU.Build.0 = Release|Any CPU
+
+		{5A9C3E42-66E4-44D5-9D6F-BA7D9E7B1F23}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5A9C3E42-66E4-44D5-9D6F-BA7D9E7B1F23}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5A9C3E42-66E4-44D5-9D6F-BA7D9E7B1F23}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5A9C3E42-66E4-44D5-9D6F-BA7D9E7B1F23}.Release|Any CPU.Build.0 = Release|Any CPU
+
+		{7D2F8E64-EE58-4F3E-B4C5-BD8A9E3C7D42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D2F8E64-EE58-4F3E-B4C5-BD8A9E3C7D42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D2F8E64-EE58-4F3E-B4C5-BD8A9E3C7D42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D2F8E64-EE58-4F3E-B4C5-BD8A9E3C7D42}.Release|Any CPU.Build.0 = Release|Any CPU
+
+		{9E3C2A11-6F7B-4BA5-BE1A-F8E3D5C7A41D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9E3C2A11-6F7B-4BA5-BE1A-F8E3D5C7A41D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9E3C2A11-6F7B-4BA5-BE1A-F8E3D5C7A41D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9E3C2A11-6F7B-4BA5-BE1A-F8E3D5C7A41D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+
+	GlobalSection(NestedProjects) = preSolution
+		{1F7F8F77-1234-4D4E-B5A1-5BBD3E789DCC} = {B52F0A48-7D5B-4F6F-A7AE-1B3B4A80C7B7}
+		{3E8A6F12-88C4-4C28-AE41-AD38F8B6AA7B} = {D5A3C978-8A12-4E69-8F25-90B5E4372ACF}
+		{5A9C3E42-66E4-44D5-9D6F-BA7D9E7B1F23} = {D5A3C978-8A12-4E69-8F25-90B5E4372ACF}
+		{7D2F8E64-EE58-4F3E-B4C5-BD8A9E3C7D42} = {E6A7D1A3-DB52-4FA0-9F1B-BA986623AE55}
+		{9E3C2A11-6F7B-4BA5-BE1A-F8E3D5C7A41D} = {F7C3A2E5-4A9D-4E5E-87C3-DA3B5F2E6C5A}
+	EndGlobalSection
+
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
